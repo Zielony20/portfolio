@@ -17,7 +17,7 @@ GitHub Pages jest dostępne dla publicznych repozytoriów w planie GitHub Free. 
 W terminalu, używając Node.js 22 w aktualnej wersji:
 
 ```bash
-cd /home/piotr/projects/portfolio
+cd ~/projects/portfolio
 npm ci
 npm run lint
 npm run check
@@ -73,7 +73,7 @@ Po zielonym zakończeniu otwórz link wyświetlony przy środowisku `github-page
 Po każdej lokalnej zmianie:
 
 ```bash
-cd /home/piotr/projects/portfolio
+cd ~/projects/portfolio
 npm run lint
 npm run check
 npm run build
