@@ -5427,27 +5427,27 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="context" x="365" y="555" class="t-muted" font-size="9" text-anchor="middle">Security Staff</text>
         </g>
 
-        <g id="node-collector" data-node-id="collector" data-node-label="Log Collector &amp; OTel" tabindex="0" role="button" aria-label="Focus Log Collector &amp; OTel, Collector service, Security · better-me-security" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Collector service" data-node-context="Security · better-me-security">
-          <title>Log Collector &amp; OTel · Collector service · Security · better-me-security</title>
+        <g id="node-collector" data-node-id="collector" data-node-label="Log Collector" tabindex="0" role="button" aria-label="Focus Log Collector, Collector service, Security · better-me-security" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Collector service" data-node-context="Security · better-me-security">
+          <title>Log Collector · Collector service · Security · better-me-security</title>
           <rect x="570" y="510" width="170" height="62" rx="8" class="c-mask"/>
           <rect x="570" y="510" width="170" height="62" rx="8" class="c-backend" data-animate="node" style="--step:8" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(576 516) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="655" y="539" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Log Collector &amp; OTel</text>
+          <text data-node-label="" data-detail-anchor="" x="655" y="539" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Log Collector</text>
         <text data-detail="context" x="655" y="555" class="t-muted" font-size="9" text-anchor="middle">Collector service</text>
         </g>
 
-        <g id="node-trivy" data-node-id="trivy" data-node-label="Trivy Scanner" tabindex="0" role="button" aria-label="Focus Trivy Scanner, Trivy service, Security · better-me-security" aria-pressed="false" data-node-kind="security" data-node-sublabel="Trivy service" data-node-context="Security · better-me-security">
-          <title>Trivy Scanner · Trivy service · Security · better-me-security</title>
+        <g id="node-trivy" data-node-id="trivy" data-node-label="CVE Scanner" tabindex="0" role="button" aria-label="Focus CVE Scanner, Scanner service, Security · better-me-security" aria-pressed="false" data-node-kind="security" data-node-sublabel="Scanner service" data-node-context="Security · better-me-security">
+          <title>CVE Scanner · Scanner service · Security · better-me-security</title>
           <rect x="865" y="510" width="160" height="62" rx="8" class="c-mask"/>
           <rect x="865" y="510" width="160" height="62" rx="8" class="c-security" data-animate="node" style="--step:11" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(871 516) scale(0.6875)">
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="945" y="539" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Trivy Scanner</text>
-        <text data-detail="context" x="945" y="555" class="t-muted" font-size="9" text-anchor="middle">Trivy service</text>
+          <text data-node-label="" data-detail-anchor="" x="945" y="539" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">CVE Scanner</text>
+        <text data-detail="context" x="945" y="555" class="t-muted" font-size="9" text-anchor="middle">Scanner service</text>
         </g>
 
         <g id="node-notifier" data-node-id="notifier" data-node-label="Telegram Notifier" tabindex="0" role="button" aria-label="Focus Telegram Notifier, Dashboard module, Security · better-me-security" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Dashboard module" data-node-context="Security · better-me-security">
@@ -5487,7 +5487,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <text x="301" y="251.5" class="t-edge-default" font-size="8" text-anchor="middle">HTTPS</text>
         </g>
         <g data-detail="context" data-edge-from="ingress" data-edge-to="server" data-edge-label="Backend API" data-edge-key="3">
-          <rect x="471.3" y="176" width="72.4" height="14" rx="3" class="c-mask"/>
+          <rect x="476.1" y="176" width="62.8" height="14" rx="3" class="c-mask"/>
           <text x="507.5" y="186" class="t-edge-default" font-size="8" text-anchor="middle">Backend API</text>
         </g>
         <g data-detail="context" data-edge-from="server" data-edge-to="ollama" data-edge-label="Model requests" data-edge-key="4">
@@ -5760,8 +5760,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
           <h3>Security integrations</h3>
         </div>
         <ul>
-          <li>Dashed links indicate configured destinations, not confirmed calls: Dashboard imports the collector module in-process and has no observed Trivy service call.</li>
-          <li>No direct Log Collector to Trivy call was found. Dashboard invokes notifier code in-process; a separate notifier service is also deployed.</li>
+          <li>Dashed links indicate configured destinations, not confirmed calls: Dashboard imports the collector module in-process and has no observed CVE Scanner service call.</li>
+          <li>No direct Log Collector to CVE Scanner call was found. Dashboard invokes notifier code in-process; a separate notifier service is also deployed.</li>
         </ul>
       </div>
 
