@@ -19,8 +19,8 @@ export default function App() {
       {/* Main Sections */}
       <main id="main-content">
         <Hero />
-        <Projects />
         <Experience />
+        <Projects />
         <Skills />
         <Contact />
       </main>

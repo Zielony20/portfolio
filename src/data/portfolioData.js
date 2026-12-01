@@ -39,7 +39,7 @@ export const featuredProjects = [
       {
         id: 'primavera-arch',
         title: 'Production Kubernetes & services architecture',
-        description: 'Comprehensive cluster layout on host .61: Cloudflare Tunnel, Cilium CNI Ingress & mTLS, Go Gin backend, AI Speech Engine, Qdrant vector DB, Multiplayer Engine, PostgreSQL, Log Collector, and Tetragon eBPF security monitoring with CVE Scanner and Telegram alerting.',
+        description: 'Comprehensive cluster layout on host .61: Cloudflare Tunnel, Traefik & Cilium mTLS, Go Gin backend, AI Speech Engine, Qdrant vector DB, Multiplayer Engine, PostgreSQL, Log Collector, and Tetragon eBPF security monitoring with CVE Scanner and Telegram alerting.',
         src: '/diagrams/primavera-architecture.html',
         imageSrc: '/diagrams/primavera-architecture.png',
       },
@@ -78,7 +78,7 @@ export const featuredProjects = [
         description: 'The repository contains container definitions, Helm charts, a KinD environment and Terraform-managed infrastructure configuration.',
         details: [
           'Docker, Kubernetes and Helm with separate deployments, services, configuration and CronJobs.',
-          'Cloudflare Tunnel, Ingress Nginx and service-access configuration, with direct Helm and manifest management.',
+          'Cloudflare Tunnel, Traefik proxy and service-access configuration, with direct Helm and manifest management.',
           'The safe-deploy script builds applications, creates pre-deployment backups, checks rollouts and health endpoints, and handles failures.',
         ],
       },
@@ -123,7 +123,7 @@ export const featuredProjects = [
       {
         id: 'betterme-arch',
         title: 'Platform architecture & Kubernetes topology',
-        description: 'Interactive system topology with multi-platform clients (Android Compose & Chrome MV3), Cilium CNI Ingress & mTLS, Axum/Tokio async Rust backend, PostgreSQL storage, Log Collector, and Tetragon eBPF security monitoring with CVE Scanner.',
+        description: 'Interactive system topology with multi-platform clients (Android Compose & Chrome MV3), Traefik & mTLS, Axum/Tokio async Rust backend, PostgreSQL storage, Log Collector, and Tetragon eBPF security monitoring with CVE Scanner.',
         src: '/diagrams/betterme-architecture.html',
         imageSrc: '/diagrams/betterme-architecture.png',
       },
@@ -174,7 +174,7 @@ export const featuredProjects = [
 export const skillsCategories = [
   {
     title: 'Backend & distributed systems',
-    skills: ['Golang', 'Java 17+', 'Rust (Axum, Tokio, SQLx)', 'Python', 'Lua', 'Gin', 'Spring Boot', 'FastAPI', 'REST API', 'GORM', 'Distributed systems', 'Data access abstraction'],
+    skills: ['Golang', 'Java 17+', 'Rust (Axum, Tokio, SQLx)', 'Python', 'Lua', 'Gin', 'Spring Boot', 'FastAPI', 'Apache Kafka', 'REST API', 'GORM', 'Distributed systems', 'Data access abstraction'],
   },
   {
     title: 'Workflow automation & AI tooling',
@@ -221,7 +221,7 @@ export const experienceTimeline = [
       'Developed and maintained software solutions across cybersecurity and cloud projects.',
       'Designed and implemented microservices, fixed bugs, prepared tests and technical documentation, and participated in code reviews.',
       'Proposed architectural solutions and adapted deployment workflows to evolving infrastructure mechanisms.',
-      'Worked with Java, Go, Python, Lua, Ansible, Kubernetes, Helm, Terraform and kpt.',
+      'Worked with Java, Go, Python, Lua, Apache Kafka, Ansible, Kubernetes, Helm, Terraform and kpt.',
       'Collaborated and communicated technical information in English.',
     ],
   },
