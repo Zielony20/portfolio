@@ -5354,15 +5354,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <text data-detail="context" x="365" y="95" class="t-muted" font-size="9" text-anchor="middle">Zero Trust edge</text>
         </g>
 
-        <g id="node-ingress" data-node-id="ingress" data-node-label="Traefik" tabindex="0" role="button" aria-label="Focus Traefik, Reverse Proxy &amp; Routing, Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="Reverse Proxy &amp; Routing" data-node-context="Architecture component">
-          <title>Traefik · Reverse Proxy &amp; Routing · Architecture component</title>
+        <g id="node-ingress" data-node-id="ingress" data-node-label="Cilium Gateway API" tabindex="0" role="button" aria-label="Focus Cilium Gateway API, Envoy &amp; HTTPRoute, Architecture component" aria-pressed="false" data-node-kind="cloud" data-node-sublabel="Envoy &amp; HTTPRoute" data-node-context="Architecture component">
+          <title>Cilium Gateway API · Envoy &amp; HTTPRoute · Architecture component</title>
           <rect x="285" y="165" width="160" height="62" rx="8" class="c-mask"/>
           <rect x="285" y="165" width="160" height="62" rx="8" class="c-cloud" data-animate="node" style="--step:3" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="cloud" class="semantic-sigil s-cloud" transform="translate(291 171) scale(0.6875)">
             <path d="M4.3 12.5h7.3a2.4 2.4 0 0 0 .2-4.8 4 4 0 0 0-7.5-1.3A3.1 3.1 0 0 0 4.3 12.5Z"/>
           </g>
-          <text data-node-label="" data-detail-anchor="" x="365" y="194" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Traefik</text>
-        <text data-detail="context" x="365" y="210" class="t-muted" font-size="9" text-anchor="middle">Reverse Proxy &amp; Routing</text>
+          <text data-node-label="" data-detail-anchor="" x="365" y="194" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">Cilium Gateway API</text>
+        <text data-detail="context" x="365" y="210" class="t-muted" font-size="9" text-anchor="middle">Envoy &amp; HTTPRoute</text>
         </g>
 
         <g id="node-llm" data-node-id="llm" data-node-label="AI &amp; Speech Engine" tabindex="0" role="button" aria-label="Focus AI &amp; Speech Engine, Ollama &amp; Python service, Application" aria-pressed="false" data-node-kind="backend" data-node-sublabel="Ollama &amp; Python service" data-node-context="Application">
@@ -5781,11 +5781,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <div class="card">
         <div class="card-header">
           <div class="card-dot cyan"></div>
-          <h3>Cilium eBPF &amp; Traefik</h3>
+          <h3>Cilium Gateway API &amp; eBPF</h3>
         </div>
         <ul>
           <li>Cloudflare Zero-Trust Tunnel terminates external traffic and provides edge DDoS protection.</li>
-          <li>Traefik routes traffic to PrimaVera Backend API and Multiplayer WebSocket engine.</li>
+          <li>Cilium Gateway API (Gateway &amp; HTTPRoute over Envoy) routes traffic to PrimaVera Backend API and Multiplayer WebSocket engine.</li>
           <li>Cilium eBPF CNI enforces transparent mTLS encryption, L3/L7 policies, and Hubble flow monitoring.</li>
         </ul>
       </div>

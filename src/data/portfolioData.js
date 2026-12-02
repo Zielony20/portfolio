@@ -39,7 +39,7 @@ export const featuredProjects = [
       {
         id: 'primavera-arch',
         title: 'Production Kubernetes & services architecture',
-        description: 'Comprehensive cluster layout on host .61: Cloudflare Tunnel, Traefik & Cilium mTLS, Go Gin backend, AI Speech Engine, Qdrant vector DB, Multiplayer Engine, PostgreSQL, Log Collector, and Tetragon eBPF security monitoring with CVE Scanner and Telegram alerting.',
+        description: 'Comprehensive cluster layout on host .61: Cloudflare Tunnel, Cilium Gateway API (eBPF & Envoy), Go Gin backend, AI Speech Engine, Qdrant vector DB, Multiplayer Engine, PostgreSQL, Log Collector, and Tetragon eBPF security monitoring with CVE Scanner and Telegram alerting.',
         src: '/diagrams/primavera-architecture.html',
         imageSrc: '/diagrams/primavera-architecture.png',
       },
@@ -78,7 +78,7 @@ export const featuredProjects = [
         description: 'The repository contains container definitions, Helm charts, a KinD environment and Terraform-managed infrastructure configuration.',
         details: [
           'Docker, Kubernetes and Helm with separate deployments, services, configuration and CronJobs.',
-          'Cloudflare Tunnel, Traefik proxy and service-access configuration, with direct Helm and manifest management.',
+          'Cloudflare Tunnel, Cilium Gateway API (Gateway/HTTPRoute) and service-access configuration, with direct Helm and manifest management.',
           'The safe-deploy script builds applications, creates pre-deployment backups, checks rollouts and health endpoints, and handles failures.',
         ],
       },
@@ -102,7 +102,7 @@ export const featuredProjects = [
       },
     ],
     publicScopeNote: 'Platform authorship and approximately 40 users confirmed on 14/10/2026. The architecture overview is based on the project code and configuration.',
-    tags: ['Go', 'Gin', 'GORM', 'PostgreSQL', 'n8n', 'Workflow automation', 'Qdrant', 'MinIO / S3', 'REST API', 'React', 'Bootstrap', 'Sass', 'JWT', 'TOTP', 'bcrypt', 'Docker', 'Kubernetes', 'KinD', 'Helm', 'Terraform', 'HashiCorp Vault', 'Cilium', 'NetworkPolicy', 'Cloudflare Tunnel', 'Google Drive API', 'Brevo', 'Telegram API', 'LLM APIs', 'Text-to-speech (TTS)', 'SQLite (tests)', 'Playwright'],
+    tags: ['Go', 'Gin', 'GORM', 'PostgreSQL', 'n8n', 'Workflow automation', 'Qdrant', 'MinIO / S3', 'REST API', 'React', 'Bootstrap', 'Sass', 'JWT', 'TOTP', 'bcrypt', 'Docker', 'Kubernetes', 'KinD', 'Helm', 'Terraform', 'HashiCorp Vault', 'Cilium', 'Gateway API', 'NetworkPolicy', 'Cloudflare Tunnel', 'Google Drive API', 'Brevo', 'Telegram API', 'LLM APIs', 'Text-to-speech (TTS)', 'SQLite (tests)', 'Playwright'],
   },
   {
     id: 'better-me',
