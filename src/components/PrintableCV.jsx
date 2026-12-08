@@ -86,7 +86,7 @@ export default function PrintableCV({ onClose }) {
           {/* Interactive portfolio callout banner */}
           <div className="mt-3 py-2 px-3 bg-teal-50/70 border border-teal-200/80 rounded-lg flex items-center justify-between gap-3">
             <span className="text-xs font-semibold text-teal-950">
-              Interactive live portfolio & architecture diagrams:
+              Interactive portfolio:
             </span>
             <a
               href={personalData.portfolioUrl}
